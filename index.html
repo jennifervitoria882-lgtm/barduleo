@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bar du Léo: boteco de verdade, com Alma de praça, tradição desde 1963.">
+  <title>Bar du Léo | Cardápio e pedidos</title>
+  <meta name="theme-color" content="#174b36">
+  <link rel="canonical" href="./">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip">63 anos de tradição • Desde 1963</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Bar du Léo - início">
+      <img src="imagens/logo.jpeg" alt="Logo do Bar du Léo" onerror="this.hidden=true">
+      <span>BAR DU <strong>LÉO</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <button class="button button-outline" id="openCart" type="button">Meu pedido <span class="cart-count" id="cartCount">0</span></button>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image-placeholder">
+        <img src="imagens/fachada.jpeg" alt="Fachada do Bar du Léo">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Jardim Glória • Juiz de Fora</p>
+        <h1>Boteco de verdade,<br><em>com alma de praça.</em></h1>
+        <p>Pastel famoso, cerveja gelada, samba e uma história que faz parte de Juiz de Fora desde 1963.</p>
+        <a class="button" href="#cardapio">Peça pelo nosso cardápio</a>
+        <span class="hero-note">63 anos de tradição</span>
+      </div>
+    </section>
+
+    <section class="quick-info">
+      <div><span class="info-icon">◷</span><strong>Tempo estimado</strong><small>30 a 40 minutos</small></div>
+      <div><span class="info-icon">⌖</span><strong>Retirada ou delivery</strong><small>Consulte a taxa de entrega</small></div>
+      <div><span class="info-icon">R$</span><strong>Pagamento</strong><small>Pix ou dinheiro</small></div>
+    </section>
+
+    <section class="section" id="cardapio">
+      <div class="section-heading">
+        <p class="eyebrow">Feito para abrir o apetite</p>
+        <h2>Nosso cardápio</h2>
+        <p>Escolha seus favoritos e monte seu pedido.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar no cardápio..." aria-label="Buscar produtos"></label>
+        <select id="categoryFilter" aria-label="Filtrar por categoria">
+          <option value="todos">Todas as categorias</option>
+        </select>
+      </div>
+      <div class="category-pills" id="categoryPills"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyProducts" hidden>Nenhum produto encontrado.</p>
+    </section>
+
+    <section class="story-section" id="historia">
+      <div class="story-photo-placeholder">
+        <img src="imagens/historia-bar.jpeg" alt="Fotografia histórica do Bar du Léo">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Uma história de família</p>
+        <h2>Desde 1963, fazendo parte da praça.</h2>
+        <p>O Bar du Léo nasceu em 1963 como uma mercearia dedicada à distribuição de pães, fundada por Avelino Vicente, o Léo, e Lecy. Com o tempo, tornou-se um tradicional boteco de praça no Jardim Glória — um lugar de encontros, sabores e boas histórias.</p>
+        <strong class="years-highlight">63 anos de tradição</strong>
+      </div>
+    </section>
+
+    <section class="section order-how">
+      <div class="section-heading">
+        <p class="eyebrow">É simples pedir</p><h2>Como funciona</h2>
+      </div>
+      <div class="steps-grid">
+        <article><b>01</b><h3>Escolha</h3><p>Encontre seus produtos favoritos no cardápio.</p></article>
+        <article><b>02</b><h3>Monte seu pedido</h3><p>Confira quantidades e o valor no carrinho.</p></article>
+        <article><b>03</b><h3>Finalize</h3><p>Informe seus dados e escolha entrega ou retirada.</p></article>
+        <article><b>04</b><h3>Envie pelo WhatsApp</h3><p>Confira a mensagem e toque em enviar para o bar receber seu pedido.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div>
+        <p class="eyebrow">Estamos esperando você</p>
+        <h2>Bar du Léo</h2>
+        <p>Rua Uruguaiana, 72 — Jardim Glória<br>Juiz de Fora — MG</p>
+        <p><a href="tel:+553232159112">(32) 3215-9112</a> · <a href="https://wa.me/5532988040130" target="_blank" rel="noopener">(32) 98804-0130</a></p>
+        <p><a href="https://www.instagram.com/barduleo/" target="_blank" rel="noopener">Instagram @barduleo</a></p>
+      </div>
+      <div class="hours-card">
+        <h3>Horário de funcionamento</h3>
+        <ul>
+          <li><span>Segunda-feira</span><strong>Fechado</strong></li>
+          <li><span>Terça-feira</span><strong>08h às 21h</strong></li>
+          <li><span>Quarta-feira</span><strong>08h às 21h</strong></li>
+          <li><span>Quinta-feira</span><strong>08h às 21h</strong></li>
+          <li><span>Sexta-feira</span><strong>08h às 21h</strong></li>
+          <li><span>Sábado</span><strong>10h às 17h</strong></li>
+          <li><span>Domingo</span><strong>10h às 17h</strong></li>
+        </ul>
+        <small>Pedidos sujeitos ao horário de funcionamento.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>BAR DU LÉO • Desde 1963</span>
+    <span>Boteco de verdade, com alma de praça.</span>
+    <a href="politica.html">Privacidade</a>
+  </footer>
+
+  <dialog class="cart-dialog" id="cartDialog">
+    <div class="dialog-header"><h2>Meu pedido</h2><button class="icon-button" id="closeCart" aria-label="Fechar">×</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+    <p class="muted small">A taxa de entrega será confirmada pelo bar no WhatsApp.</p>
+    <button class="button button-full" id="goCheckout" type="button">Finalizar pedido</button>
+  </dialog>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

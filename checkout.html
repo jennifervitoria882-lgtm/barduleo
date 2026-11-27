@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174b36">
+  <meta name="description" content="Finalize seu pedido do Bar du Léo diretamente pelo WhatsApp.">
+  <title>Finalizar pedido | Bar du Léo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header checkout-header">
+    <a class="brand" href="index.html"><img src="imagens/logo.jpeg" alt=""><span>BAR DU <strong>LÉO</strong></span></a>
+    <a class="button button-outline" href="index.html#cardapio">Voltar ao cardápio</a>
+  </header>
+  <main class="admin-main checkout-main">
+    <div class="section-heading"><p class="eyebrow">Só falta confirmar</p><h1>Finalizar pedido</h1><p>Confira os itens e informe os dados para enviar ao Bar du Léo pelo WhatsApp.</p></div>
+    <div class="admin-columns checkout-columns">
+      <section class="admin-panel">
+        <h2>Seus dados</h2>
+        <form id="checkoutForm">
+          <label for="customerName">Seu nome</label>
+          <input id="customerName" name="customerName" autocomplete="name" maxlength="80" required>
+          <label for="deliveryType">Como deseja receber?</label>
+          <select id="deliveryType" name="deliveryType">
+            <option value="delivery">Delivery (pedido mínimo R$ 20,00)</option>
+            <option value="retirada">Retirada no bar</option>
+          </select>
+          <div id="addressFields">
+            <label for="street">Rua / avenida</label><input id="street" name="street" autocomplete="street-address" maxlength="120">
+            <label for="number">Número</label><input id="number" name="number" maxlength="20">
+            <label for="neighborhood">Bairro</label><input id="neighborhood" name="neighborhood" maxlength="80">
+            <label for="complement">Complemento (opcional)</label><input id="complement" name="complement" maxlength="80">
+            <label for="reference">Ponto de referência (opcional)</label><input id="reference" name="reference" maxlength="120">
+          </div>
+          <label for="notes">Observações do pedido (opcional)</label>
+          <textarea id="notes" name="notes" rows="3" maxlength="500" placeholder="Alguma orientação para o pedido?"></textarea>
+          <p class="form-hint">A taxa de entrega será confirmada pelo estabelecimento no WhatsApp. Seu pedido só será recebido pelo bar depois que você enviar a mensagem.</p>
+          <button class="button button-full" type="submit">Finalizar pedido pelo WhatsApp</button>
+          <p class="form-error" id="checkoutError" role="alert" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="admin-panel">
+        <h2>Resumo da compra</h2>
+        <div id="checkoutSummary"></div>
+        <hr>
+        <p class="checkout-total">Total dos produtos: <strong id="checkoutSubtotal">R$ 0,00</strong></p>
+        <p class="muted small">Entrega, quando solicitada, será confirmada pelo bar.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><span>BAR DU LÉO • Desde 1963</span><a href="politica.html">Política de Privacidade</a></footer>
+  <script src="produtos.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
